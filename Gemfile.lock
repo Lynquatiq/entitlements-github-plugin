@@ -81,7 +81,7 @@ GEM
       logger
     regexp_parser (2.9.2)
     retryable (3.0.5)
-    rexml (3.3.9)
+    rexml (3.4.2)
     rspec (3.13.0)
       rspec-core (~> 3.13.0)
       rspec-expectations (~> 3.13.0)
